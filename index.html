@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NAPEC 2025 : La Vision Énergétique de l'Algérie</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 500px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+            max-height: 350px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 350px;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <header class="bg-[#003F5C] text-white p-8 text-center">
+        <h1 class="text-4xl md:text-5xl font-extrabold mb-2">NAPEC 2025 : L'Avenir Énergétique de l'Algérie</h1>
+        <p class="text-lg text-gray-300">Une synthèse visuelle de la stratégie et des ambitions de l'Algérie, pont énergétique entre l'Afrique et l'Europe.</p>
+    </header>
+
+    <main class="container mx-auto p-4 md:p-8">
+        
+        <section id="overview" class="mb-12">
+            <h2 class="text-3xl font-bold text-center text-[#003F5C] mb-8">Le Salon NAPEC 2025 en Chiffres</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-center">
+                <div class="bg-white rounded-lg shadow-xl p-8 transform hover:scale-105 transition-transform duration-300">
+                    <p class="text-6xl font-black text-[#7A5195]">500+</p>
+                    <p class="text-xl font-semibold mt-2">Exposants</p>
+                    <p class="text-gray-600 mt-1">Représentant l'ensemble de la chaîne de valeur énergétique.</p>
+                </div>
+                <div class="bg-white rounded-lg shadow-xl p-8 transform hover:scale-105 transition-transform duration-300">
+                    <p class="text-6xl font-black text-[#EF5675]">60</p>
+                    <p class="text-xl font-semibold mt-2">Pays</p>
+                    <p class="text-gray-600 mt-1">Soulignant la portée internationale de l'événement.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="strategy" class="mb-12">
+            <h2 class="text-3xl font-bold text-center text-[#003F5C] mb-8">La Stratégie Énergétique Algérienne 2025-2029</h2>
+             <div class="bg-white rounded-lg shadow-md p-6 mb-8">
+                <p class="text-center text-gray-700 leading-relaxed">
+                    L'Algérie déploie une vision claire pour moderniser son secteur énergétique. Le plan d'investissement pour 2025-2029 met fortement l'accent sur l'augmentation des capacités de production et des réserves, tout en préparant l'avenir avec des projets de raffinage et de pétrochimie pour accroître la valeur ajoutée locale.
+                </p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                <div class="bg-white rounded-lg shadow-md p-6">
+                    <h3 class="text-xl font-bold text-center mb-4">Allocation des Investissements</h3>
+                    <div class="chart-container">
+                        <canvas id="investmentChart"></canvas>
+                    </div>
+                </div>
+                 <div class="bg-white rounded-lg shadow-md p-6 h-full flex flex-col justify-center">
+                    <h3 class="text-xl font-bold text-center mb-4">Une Transition Énergétique Équilibrée</h3>
+                    <p class="text-gray-700 mb-6 text-center">L'Algérie adopte une approche pragmatique, considérant le gaz naturel comme une énergie de transition centrale tout en accélérant le développement des énergies propres pour un avenir durable.</p>
+                    <div class="flex justify-around items-center space-x-4">
+                        <div class="text-center p-4 rounded-lg bg-blue-50 border-2 border-blue-200 flex-1">
+                             <span class="text-4xl">⛽</span>
+                            <p class="font-bold text-lg text-[#003F5C]">Gaz Naturel</p>
+                            <p class="text-sm text-gray-600">Pilier de la sécurité énergétique et ressource de transition la plus propre.</p>
+                        </div>
+                        <div class="text-2xl font-bold text-[#7A5195]">+</div>
+                         <div class="text-center p-4 rounded-lg bg-green-50 border-2 border-green-200 flex-1">
+                            <span class="text-4xl">⚡</span>
+                            <p class="font-bold text-lg text-[#003F5C]">Renouvelables & Hydrogène</p>
+                            <p class="text-sm text-gray-600">3200 MW de projets lancés et développement du corridor d'hydrogène vers l'Europe.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="cooperation" class="mb-12">
+            <h2 class="text-3xl font-bold text-center text-[#003F5C] mb-8">Partenariats Stratégiques : Un Pont entre les Continents</h2>
+             <div class="bg-white rounded-lg shadow-md p-6 mb-8 md:col-span-2">
+                <p class="text-center text-gray-700 leading-relaxed">
+                    Grâce à sa position géographique unique, l'Algérie initie et participe à des projets d'infrastructures majeurs qui visent à renforcer la sécurité énergétique et à promouvoir une intégration régionale durable entre l'Afrique et l'Europe.
+                </p>
+            </div>
+            <div class="bg-white rounded-lg shadow-md p-8">
+                 <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="border-r-0 md:border-r-2 border-gray-200 pr-8">
+                        <h3 class="text-2xl font-bold text-[#7A5195] mb-4">Projet de Gazoduc Transsaharien</h3>
+                         <p class="text-gray-700 mb-4">Ce projet emblématique reliera les vastes ressources gazières du Nigeria aux marchés européens, en passant par le Niger et l'Algérie. Il représente un modèle de coopération Sud-Sud.</p>
+                        <div class="text-center bg-gray-50 p-4 rounded-lg">
+                           <p class="text-3xl font-black text-[#FFA600]">30 Milliards m³</p>
+                           <p class="font-semibold text-gray-600">de capacité d'exportation par an</p>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="text-2xl font-bold text-[#EF5675] mb-4">Projet "SoutH2 Corridor"</h3>
+                        <p class="text-gray-700 mb-4">En collaboration avec des partenaires européens, ce projet vise à produire et à transporter de l'hydrogène vert vers l'Europe, positionnant l'Algérie comme un acteur clé de la décarbonation.</p>
+                         <div class="text-center bg-gray-50 p-4 rounded-lg">
+                           <p class="text-3xl font-black text-[#FFA600]">Partenariat Stratégique</p>
+                           <p class="font-semibold text-gray-600">Algérie, Allemagne, Italie, Autriche</p>
+                        </div>
+                    </div>
+                 </div>
+            </div>
+        </section>
+
+        <section id="investment" class="mb-12">
+            <h2 class="text-3xl font-bold text-center text-[#003F5C] mb-8">Une Destination d'Investissement Attractive</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="md:col-span-1 bg-white rounded-lg shadow-xl p-8 flex flex-col justify-center items-center text-center">
+                    <p class="text-5xl lg:text-6xl font-black text-[#FFA600]">$600 M</p>
+                    <p class="text-xl font-semibold mt-2">Engagements Confirmés</p>
+                    <p class="text-gray-600 mt-1">Preuve de la confiance des investisseurs suite aux derniers appels d'offres.</p>
+                </div>
+                <div class="md:col-span-2 bg-white rounded-lg shadow-md p-8">
+                    <h3 class="text-xl font-bold text-center mb-6">Les Clés de l'Attractivité Algérienne</h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <span class="text-2xl mr-4">🛡️</span>
+                            <div>
+                                <h4 class="font-bold">Stabilité et Sécurité</h4>
+                                <p class="text-gray-600">Qualifiée "d'île de stabilité" dans la région, offrant un environnement sûr pour les investissements à long terme.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                             <span class="text-2xl mr-4">📜</span>
+                            <div>
+                                <h4 class="font-bold">Cadre Réglementaire Favorable</h4>
+                                <p class="text-gray-600">Une loi sur les hydrocarbures moderne, flexible et incitative, adaptée aux exigences du marché international.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                             <span class="text-2xl mr-4">🤝</span>
+                            <div>
+                                <h4 class="font-bold">Diversification des Partenariats</h4>
+                                <p class="text-gray-600">Une politique d'ouverture active à de nouveaux investisseurs au-delà des partenaires traditionnels.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+        <section id="meetings" class="mb-12">
+            <h2 class="text-3xl font-bold text-center text-[#003F5C] mb-8">Rencontres Stratégiques et Partenariats Mondiaux</h2>
+            <p class="text-center text-gray-700 leading-relaxed max-w-3xl mx-auto mb-8">
+                NAPEC 2025 a été le théâtre d'intenses activités diplomatiques et commerciales, avec des rencontres de haut niveau entre les dirigeants algériens et les géants mondiaux de l'énergie, débouchant sur des accords concrets.
+            </p>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <div class="bg-white rounded-lg shadow-md p-6">
+                    <h3 class="text-xl font-bold text-[#003F5C] mb-4">Entretiens de Haut Niveau</h3>
+                    <p class="text-gray-600 mb-4">Le Ministre Arkab et le PDG de Sonatrach ont rencontré des dirigeants de :</p>
+                    <div class="flex flex-wrap gap-4 justify-center">
+                        <span class="bg-blue-100 text-blue-800 text-sm font-semibold mr-2 px-2.5 py-0.5 rounded">ExxonMobil</span>
+                        <span class="bg-red-100 text-red-800 text-sm font-semibold mr-2 px-2.5 py-0.5 rounded">Chevron</span>
+                        <span class="bg-green-100 text-green-800 text-sm font-semibold mr-2 px-2.5 py-0.5 rounded">Occidental (OXY)</span>
+                        <span class="bg-yellow-100 text-yellow-800 text-sm font-semibold mr-2 px-2.5 py-0.5 rounded">Cepsa</span>
+                        <span class="bg-purple-100 text-purple-800 text-sm font-semibold mr-2 px-2.5 py-0.5 rounded">Halliburton</span>
+                        <span class="bg-indigo-100 text-indigo-800 text-sm font-semibold mr-2 px-2.5 py-0.5 rounded">Petrogas</span>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-md p-6">
+                    <h3 class="text-xl font-bold text-[#003F5C] mb-4">Accords et Projets Concrets</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <span class="text-xl mr-3">✍️</span>
+                            <p class="text-gray-700"><span class="font-bold">Alnaft & Petrogas (Oman) :</span> Signature de deux conventions d'études pour évaluer le potentiel des bassins de Touggourt et Berkine.</p>
+                        </li>
+                        <li class="flex items-start">
+                             <span class="text-xl mr-3">🛠️</span>
+                            <p class="text-gray-700"><span class="font-bold">ENAC (Sonatrach) :</span> Lancement imminent de deux projets de gazoducs et oléoducs dans le sud du pays.</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="frontiers" class="mb-12">
+            <h2 class="text-3xl font-bold text-center text-[#003F5C] mb-8">Nouvelles Frontières : Le Potentiel Offshore et Non Conventionnel</h2>
+            <div class="bg-white rounded-lg shadow-md p-8 text-center">
+                <p class="text-gray-700 leading-relaxed max-w-3xl mx-auto mb-8">L'Algérie se tourne vers l'avenir en explorant de nouvelles ressources pour garantir sa sécurité énergétique à long terme. Le développement de ces potentiels nécessite innovation, investissements ciblés et partenariats internationaux.</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="p-6 bg-blue-50 rounded-lg border-2 border-blue-200">
+                        <p class="text-6xl">🌊</p>
+                        <h4 class="text-2xl font-bold mt-2 text-[#003F5C]">Hydrocarbures Offshore</h4>
+                        <p class="text-gray-600 mt-2">Évaluation du potentiel en mer Méditerranée pour diversifier les sources d'approvisionnement.</p>
+                    </div>
+                    <div class="p-6 bg-gray-50 rounded-lg border-2 border-gray-200">
+                        <p class="text-6xl">🔥</p>
+                        <h4 class="text-2xl font-bold mt-2 text-[#003F5C]">Gaz de Schiste</h4>
+                        <p class="text-gray-600 mt-2">Une alternative stratégique face au déclin de certains gisements conventionnels.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="desalination" class="mb-12">
+            <h2 class="text-3xl font-bold text-center text-[#003F5C] mb-8">Sécurité Hydrique et Énergie Propre : Le Modèle du Dessalement</h2>
+             <div class="bg-white rounded-lg shadow-md p-6 mb-8">
+                <p class="text-center text-gray-700 leading-relaxed">
+                    Le programme national de dessalement d'eau de mer, porté par Algerian Energy Company, a suscité un vif intérêt international. Il est perçu comme un modèle exemplaire alliant sécurité hydrique et transition énergétique.
+                </p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                <div class="bg-white rounded-lg shadow-md p-6 text-center">
+                     <h3 class="text-xl font-bold text-center mb-6">Le Programme en Bref</h3>
+                     <div class="space-y-6">
+                        <div>
+                           <p class="text-5xl font-black text-[#7A5195]">6</p>
+                           <p class="font-semibold text-gray-600 text-lg">Nouvelles usines de dessalement</p>
+                        </div>
+                        <div>
+                           <p class="text-5xl font-black text-[#EF5675]">1.8 M</p>
+                           <p class="font-semibold text-gray-600 text-lg">de mètres cubes produits par jour</p>
+                        </div>
+                     </div>
+                </div>
+                 <div class="bg-white rounded-lg shadow-md p-6">
+                    <h3 class="text-xl font-bold text-center mb-4">Mix Énergétique des Usines</h3>
+                    <div class="chart-container">
+                        <canvas id="desalinationChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="technology" class="mb-12">
+             <h2 class="text-3xl font-bold text-center text-[#003F5C] mb-8">Technologie et Innovation au Cœur de la Transition</h2>
+             <div class="bg-white rounded-lg shadow-md p-8">
+                 <p class="text-center text-gray-700 leading-relaxed max-w-3xl mx-auto mb-8">Les débats ont souligné que la transition vers une économie bas-carbone est indissociable de l'adoption de technologies de pointe. L'innovation est le pilier de la stratégie algérienne pour une production énergétique durable et efficiente.</p>
+                 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="p-4 border rounded-lg text-center bg-gray-50">
+                        <p class="text-4xl mb-2">🧠</p>
+                        <h4 class="font-bold">IA & Internet des Objets</h4>
+                        <p class="text-sm text-gray-600">Pour la surveillance des puits, la gestion à distance et l'optimisation des ressources.</p>
+                    </div>
+                     <div class="p-4 border rounded-lg text-center bg-gray-50">
+                        <p class="text-4xl mb-2">💨</p>
+                        <h4 class="font-bold">Captage du Carbone (CCUS)</h4>
+                        <p class="text-sm text-gray-600">Coopération technique pour réduire l'empreinte carbone de l'amont pétrolier.</p>
+                    </div>
+                     <div class="p-4 border rounded-lg text-center bg-gray-50">
+                        <p class="text-4xl mb-2">💻</p>
+                        <h4 class="font-bold">Numérisation</h4>
+                        <p class="text-sm text-gray-600">Intégration de systèmes intelligents pour améliorer la performance et la sécurité.</p>
+                    </div>
+                 </div>
+             </div>
+        </section>
+
+        <section id="mining" class="mb-12">
+            <h2 class="text-3xl font-bold text-center text-[#003F5C] mb-8">Au-delà de l'Énergie : Le Levier du Secteur Minier</h2>
+            <div class="bg-white rounded-lg shadow-md p-8 text-center">
+                <p class="text-gray-700 leading-relaxed max-w-3xl mx-auto mb-8">L'Algérie diversifie son économie en développant des projets miniers d'envergure. Ces projets visent à valoriser les ressources locales, créer de la valeur ajoutée et réduire la dépendance aux importations.</p>
+                <div class="flex flex-wrap justify-center gap-8">
+                    <div class="p-4 bg-gray-100 rounded-lg w-48">
+                         <p class="text-5xl">⛏️</p>
+                        <h4 class="text-lg font-bold mt-2">Fer</h4>
+                        <p class="text-sm text-gray-600">Projet Gara Djebilet</p>
+                    </div>
+                     <div class="p-4 bg-gray-100 rounded-lg w-48">
+                         <p class="text-5xl">🌿</p>
+                        <h4 class="text-lg font-bold mt-2">Phosphate</h4>
+                        <p class="text-sm text-gray-600">Projet Bled El Hadba</p>
+                    </div>
+                    <div class="p-4 bg-gray-100 rounded-lg w-48">
+                         <p class="text-5xl">🔩</p>
+                        <h4 class="text-lg font-bold mt-2">Zinc & Plomb</h4>
+                        <p class="text-sm text-gray-600">Projet Oued Amizour</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-[#003F5C] text-white text-center p-6 mt-12">
+        <p>Cette infographie synthétise les annonces et orientations stratégiques présentées lors du salon NAPEC 2025.</p>
+        <p class="text-sm text-gray-400 mt-1">Conception visuelle réalisée par Lokmane B - Octobre 2025.</p>
+    </footer>
+
+    <script>
+        function wrapLabel(str, maxWidth) {
+      
